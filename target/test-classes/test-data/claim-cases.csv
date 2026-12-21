@@ -1,6 +1,0 @@
-caseType,patientId,policyNumber,diagnosisCode,claimAmount,documentType,uploadFile
-valid,PAT-1001,POL-2001,J10.1,125.50,invoice,test-data/supporting-document.txt
-valid,PAT-1002,POL-2002,M54.5,0.01,medical-record,test-data/supporting-document.txt
-negative-amount,PAT-1003,POL-2003,R51.9,0,prescription,test-data/supporting-document.txt
-negative-amount,PAT-1004,POL-2004,S93.4,-12.50,invoice,test-data/supporting-document.txt
-missing-upload,PAT-1005,POL-2005,E11.9,55.00,medical-record,

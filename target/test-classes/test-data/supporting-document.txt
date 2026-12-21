@@ -1,1 +1,0 @@
-Mock supporting document for automated portal testing.
