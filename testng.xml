@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Claims Portal UI Suite" parallel="methods" thread-count="2" data-provider-thread-count="2">
+    <listeners>
+        <listener class-name="com.claims.automation.reporting.ExtentReportListener"/>
+    </listeners>
+    <test name="Medical Claims Portal Tests">
+        <classes>
+            <class name="com.claims.automation.tests.LoginTest"/>
+            <class name="com.claims.automation.tests.ClaimSubmissionTest"/>
+        </classes>
+    </test>
+</suite>
