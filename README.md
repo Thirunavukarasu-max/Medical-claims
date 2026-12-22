@@ -1,3 +1,4 @@
+[![Medical Claims QA CI](https://github.com/Thirunavukarasu-max/Medical-claims/actions/workflows/ci-tests.yml/badge.svg)](https://github.com/Thirunavukarasu-max/Medical-claims/actions/workflows/ci-tests.yml)
 # Medical Claims Adjudication Portal - QA Automation
 
 A portfolio-ready UI automation framework for a self-contained claims portal. It demonstrates Java 17, Maven, Selenium 4, TestNG, strict Page Object Model, JDBC/MySQL verification, and ExtentReports. The mock application is served directly from test resources, so no external application is needed.
